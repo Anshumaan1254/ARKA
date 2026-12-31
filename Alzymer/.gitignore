@@ -1,0 +1,4 @@
+# Photos, voices and face data of people stay on the machine that runs the app.
+static/uploads/
+data/embeddings.json
+__pycache__/
